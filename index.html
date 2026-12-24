@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PricePlan - Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">PRICEPLAN</div>
+        <p>Choose the perfect plan for you</p>
+    </header>
+
+    <main class="container">
+
+        <section class="heading">
+            <h1>Simple & Transparent Pricing</h1>
+            <p>Choose a plan that works best for you.</p>
+        </section>
+
+        <div class="billing-toggle">
+            <button class="toggle-btn active" id="monthlyBtn">
+                Monthly
+            </button>
+            <button class="toggle-btn" id="yearlyBtn">
+                Yearly
+            </button>
+        </div>
+
+        <section class="pricing-container">
+
+            <div class="pricing-card">
+                <h2>Starter</h2>
+                <p class="description">Perfect for beginners</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="price-value"
+                        data-monthly="499"
+                        data-yearly="4790">499</span>
+                </div>
+
+                <p class="billing-period">per month</p>
+
+                <ul class="features">
+                    <li>✓ Basic Features</li>
+                    <li>✓ 5 Projects</li>
+                    <li>✓ Email Support</li>
+                    <li>✓ Basic Analytics</li>
+                    <li>✓ 5 GB Storage</li>
+                </ul>
+
+                <button class="get-started">Get Started</button>
+            </div>
+
+            <div class="pricing-card popular">
+
+                <span class="badge popular-badge">POPULAR</span>
+
+                <h2>Professional</h2>
+                <p class="description">Perfect for professionals</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="price-value"
+                        data-monthly="999"
+                        data-yearly="9590">999</span>
+                </div>
+
+                <p class="billing-period">per month</p>
+
+                <ul class="features">
+                    <li>✓ All Starter Features</li>
+                    <li>✓ 20 Projects</li>
+                    <li>✓ Priority Support</li>
+                    <li>✓ Advanced Analytics</li>
+                    <li>✓ 50 GB Storage</li>
+                </ul>
+
+                <button class="get-started">Get Started</button>
+            </div>
+
+            <div class="pricing-card">
+
+                <span class="badge value-badge">BEST VALUE</span>
+
+                <h2>Team</h2>
+                <p class="description">Perfect for growing teams</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="price-value"
+                        data-monthly="1999"
+                        data-yearly="19190">1999</span>
+                </div>
+
+                <p class="billing-period">per month</p>
+
+                <ul class="features">
+                    <li>✓ All Pro Features</li>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ 24/7 Support</li>
+                    <li>✓ Team Analytics</li>
+                    <li>✓ 200 GB Storage</li>
+                </ul>
+
+                <button class="get-started">Get Started</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 PricePlan. All Rights Reserved.</p>
+    </footer>
+
+    <div class="modal" id="checkoutModal">
+
+        <div class="modal-box">
+
+            <button class="modal-close" id="closeModal">&times;</button>
+
+            <h2>Complete Your Subscription</h2>
+            <p class="modal-subtitle">Review your selected plan</p>
+
+            <div class="selected-plan">
+                <h3 id="selectedPlan">Starter</h3>
+
+                <h2>
+                    <span id="selectedPrice">₹499</span>
+                </h2>
+
+                <p id="selectedPeriod">per month</p>
+            </div>
+
+            <form id="checkoutForm">
+
+                <label for="fullName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <button type="submit" class="confirm-btn">
+                    Confirm Plan
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="modal" id="successModal">
+
+        <div class="modal-box success-box">
+
+            <div class="success-icon">✓</div>
+
+            <h2>Subscription Successful!</h2>
+
+            <p id="successText">
+                Your plan has been selected successfully.
+            </p>
+
+            <button class="confirm-btn" id="successClose">
+                Continue
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
